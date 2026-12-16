@@ -4,7 +4,8 @@
 
 Iris preserves editor-native recipes, manages multiple virtual versions of an
 edit, renders them when supported, and publishes the preferred version. It is a
-local Go service with an adapter boundary for external editors.
+local service with an adapter boundary for external editors. Its implementation
+language has not been selected.
 
 This is a design target. There is no implementation yet, and none of the storage
 or editor behavior has been validated.
