@@ -1,13 +1,14 @@
 # Iris
 
-Iris is a planned Go service for preserving non-destructive photo edits,
+Iris is a planned service for preserving non-destructive photo edits,
 managing virtual versions, and publishing a selected edit without changing the
 original.
 
 ## Status
 
-This repository currently contains design documentation only. The contracts
-below are design intent, not implemented or validated behavior.
+This repository currently contains design documentation only. Its implementation
+language has not been selected. The contracts below are design intent, not
+implemented or validated behavior.
 
 ## Scope
 
